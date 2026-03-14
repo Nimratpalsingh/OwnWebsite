@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nimratpal Singh — Developer & Designer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400;500&family=Satoshi:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Noise Overlay -->
+  <div class="noise"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-mark">NS</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#work" class="nav-link">Work</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Hire Me</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#work" class="mobile-link">Work</a></li>
+      <li><a href="#skills" class="mobile-link">Skills</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span>
+        <span>Available for projects</span>
+      </div>
+      <h1 class="hero-title reveal">
+        <span class="title-line">I design</span>
+        <span class="title-line italic">Websites for</span>
+        <span class="title-line">Local Businesses</span>
+      </h1>
+      <p class="hero-desc reveal">Full-stack developer & UI designer turning ideas into fast, beautiful, and purposeful digital products.</p>
+      <div class="hero-actions reveal">
+        <a href="#work" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-ghost">Let's Talk</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat reveal">
+        <span class="stat-num" data-target="11">0</span>+
+        <span class="stat-label">Projects</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat reveal">
+        <span class="stat-num" data-target="8">0</span>+
+        <span class="stat-label">Clients</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat reveal">
+        <span class="stat-num" data-target="2">0</span>+
+        <span class="stat-label">Years</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MARQUEE ===== -->
+  <div class="marquee-wrapper">
+    <div class="marquee-track">
+      <div class="marquee-content">
+        <span>React</span><span class="dot">✦</span>
+        <span>Node.js</span><span class="dot">✦</span>
+        <span>UI/UX</span><span class="dot">✦</span>
+        <span>TypeScript</span><span class="dot">✦</span>
+        <span>MongoDB</span><span class="dot">✦</span>
+        <span>Figma</span><span class="dot">✦</span>
+        <span>Next.js</span><span class="dot">✦</span>
+        <span>Tailwind</span><span class="dot">✦</span>
+        <span>PostgreSQL</span><span class="dot">✦</span>
+        <span>AWS</span><span class="dot">✦</span>
+        <span>GraphQL</span><span class="dot">✦</span>
+        <span>Docker</span><span class="dot">✦</span>
+        <!-- duplicate for seamless loop -->
+        <span>React</span><span class="dot">✦</span>
+        <span>Node.js</span><span class="dot">✦</span>
+        <span>UI/UX</span><span class="dot">✦</span>
+        <span>TypeScript</span><span class="dot">✦</span>
+        <span>MongoDB</span><span class="dot">✦</span>
+        <span>Figma</span><span class="dot">✦</span>
+        <span>Next.js</span><span class="dot">✦</span>
+        <span>Tailwind</span><span class="dot">✦</span>
+        <span>PostgreSQL</span><span class="dot">✦</span>
+        <span>AWS</span><span class="dot">✦</span>
+        <span>GraphQL</span><span class="dot">✦</span>
+        <span>Docker</span><span class="dot">✦</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-left">
+          <div class="section-label reveal">About Me</div>
+          <h2 class="section-title reveal">A developer who <em>thinks</em> like a designer</h2>
+          <p class="about-text reveal">I'm Nimratpal Singh — a full-stack developer and Mechanical Engineering student with a passion for building products that don't just work, but feel effortless. I bridge the gap between engineering precision and design sensibility.</p>
+          <p class="about-text reveal">Currently pursuing my Bachelor's in Mechanical Engineering from PEC Chandigarh while freelancing for clients globally. Every project is a chance to push what's possible on the web.</p>
+          <div class="about-tags reveal">
+            <span class="tag">Open Source</span>
+            <span class="tag">UI Systems</span>
+            <span class="tag">Performance</span>
+            <span class="tag">Accessibility</span>
+          </div>
+          <a href="#contact" class="btn btn-primary reveal">Download Resume</a>
+        </div>
+        <div class="about-right reveal">
+          <div class="photo-card">
+            <div class="photo-inner">
+              <div class="photo-placeholder">
+                <div class="avatar-initials">NS</div>
+                <div class="photo-accent"></div>
+              </div>
+            </div>
+            <div class="photo-tag">
+              <span class="badge-dot"></span>
+              <span>ME Student & Freelancer</span>
+            </div>
+            <div class="photo-decoration"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WORK ===== -->
+  <section class="work section" id="work">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label reveal">Featured Work</div>
+        <h2 class="section-title reveal">Selected <em>Projects</em></h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <div class="project-card card-large reveal" data-cat="Web App">
+          <div class="project-visual vis-1">
+            <div class="project-mockup">
+              <div class="mockup-bar"><span></span><span></span><span></span></div>
+              <div class="mockup-content">
+                <div class="mockup-line w80"></div>
+                <div class="mockup-line w60"></div>
+                <div class="mockup-blocks">
+                  <div class="mockup-block"></div>
+                  <div class="mockup-block"></div>
+                  <div class="mockup-block"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="project-num">01</span>
+              <span class="project-cat">Web App</span>
+            </div>
+            <h3 class="project-title">NovaDash — Analytics Platform</h3>
+            <p class="project-desc">A real-time analytics dashboard for SaaS teams. Built with React, D3.js, and WebSockets for live data visualization.</p>
+            <div class="project-stack">
+              <span>React</span><span>D3.js</span><span>Node.js</span><span>PostgreSQL</span>
+            </div>
+            <a href="#" class="project-link">View Project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></a>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-cat="E-Commerce">
+          <div class="project-visual vis-2">
+            <div class="project-mockup">
+              <div class="mockup-bar"><span></span><span></span><span></span></div>
+              <div class="mockup-content">
+                <div class="mockup-product">
+                  <div class="mp-img"></div>
+                  <div class="mp-text">
+                    <div class="mockup-line w70"></div>
+                    <div class="mockup-line w40"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="project-num">02</span>
+              <span class="project-cat">E-Commerce</span>
+            </div>
+            <h3 class="project-title">Luxe — Fashion Store</h3>
+            <p class="project-desc">A premium e-commerce experience with smooth animations, cart management, and Stripe payments.</p>
+            <div class="project-stack">
+              <span>Next.js</span><span>Stripe</span><span>Tailwind</span>
+            </div>
+            <a href="#" class="project-link">View Project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></a>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-cat="Mobile App">
+          <div class="project-visual vis-3">
+            <div class="project-mockup mobile-mockup">
+              <div class="phone-frame">
+                <div class="phone-notch"></div>
+                <div class="phone-content">
+                  <div class="mockup-line w60"></div>
+                  <div class="mockup-line w80"></div>
+                  <div class="phone-card"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="project-num">03</span>
+              <span class="project-cat">Mobile App</span>
+            </div>
+            <h3 class="project-title">Bloom — Habit Tracker</h3>
+            <p class="project-desc">A cross-platform habit tracking app with gamification, streak tracking, and push notifications.</p>
+            <div class="project-stack">
+              <span>React Native</span><span>Firebase</span><span>Redux</span>
+            </div>
+            <a href="#" class="project-link">View Project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></a>
+          </div>
+        </div>
+
+        <div class="project-card card-wide reveal" data-cat="AI / ML">
+          <div class="project-visual vis-4">
+            <div class="ai-visual">
+              <div class="ai-nodes">
+                <div class="ai-node n1"></div>
+                <div class="ai-node n2"></div>
+                <div class="ai-node n3"></div>
+                <div class="ai-node n4"></div>
+                <div class="ai-node n5"></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">
+              <span class="project-num">04</span>
+              <span class="project-cat">AI / ML</span>
+            </div>
+            <h3 class="project-title">Sentient — AI Writing Assistant</h3>
+            <p class="project-desc">An AI-powered writing tool integrating GPT-4 with a rich text editor, real-time suggestions, and tone detection.</p>
+            <div class="project-stack">
+              <span>Python</span><span>FastAPI</span><span>OpenAI</span><span>React</span>
+            </div>
+            <a href="#" class="project-link">View Project <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label reveal">Expertise</div>
+        <h2 class="section-title reveal">Skills & <em>Capabilities</em></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-category reveal">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3>Frontend</h3>
+          <ul>
+            <li><span>React / Next.js</span><div class="skill-bar"><div class="skill-fill" data-w="95"></div></div></li>
+            <li><span>TypeScript</span><div class="skill-bar"><div class="skill-fill" data-w="88"></div></div></li>
+            <li><span>CSS / Tailwind</span><div class="skill-bar"><div class="skill-fill" data-w="92"></div></div></li>
+            <li><span>Three.js / GSAP</span><div class="skill-bar"><div class="skill-fill" data-w="75"></div></div></li>
+          </ul>
+        </div>
+        <div class="skill-category reveal">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <h3>Backend</h3>
+          <ul>
+            <li><span>Node.js / Express</span><div class="skill-bar"><div class="skill-fill" data-w="90"></div></div></li>
+            <li><span>Python / FastAPI</span><div class="skill-bar"><div class="skill-fill" data-w="82"></div></div></li>
+            <li><span>GraphQL</span><div class="skill-bar"><div class="skill-fill" data-w="78"></div></div></li>
+            <li><span>REST APIs</span><div class="skill-bar"><div class="skill-fill" data-w="94"></div></div></li>
+          </ul>
+        </div>
+        <div class="skill-category reveal">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+          </div>
+          <h3>Database & Cloud</h3>
+          <ul>
+            <li><span>PostgreSQL</span><div class="skill-bar"><div class="skill-fill" data-w="85"></div></div></li>
+            <li><span>MongoDB</span><div class="skill-bar"><div class="skill-fill" data-w="88"></div></div></li>
+            <li><span>AWS / Vercel</span><div class="skill-bar"><div class="skill-fill" data-w="80"></div></div></li>
+            <li><span>Docker / CI/CD</span><div class="skill-bar"><div class="skill-fill" data-w="72"></div></div></li>
+          </ul>
+        </div>
+        <div class="skill-category reveal">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3>Design</h3>
+          <ul>
+            <li><span>Figma</span><div class="skill-bar"><div class="skill-fill" data-w="88"></div></div></li>
+            <li><span>UI/UX Design</span><div class="skill-bar"><div class="skill-fill" data-w="82"></div></div></li>
+            <li><span>Motion Design</span><div class="skill-bar"><div class="skill-fill" data-w="70"></div></div></li>
+            <li><span>Branding</span><div class="skill-bar"><div class="skill-fill" data-w="65"></div></div></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label reveal">Testimonials</div>
+        <h2 class="section-title reveal">What Clients <em>Say</em></h2>
+      </div>
+      <div class="testimonial-grid">
+        <div class="testimonial-card reveal">
+          <div class="quote-icon">"</div>
+          <p>Nimratpal delivered an exceptional dashboard product. The code was clean, performant, and the UI was beyond our expectations. We'll definitely work again.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar av1">SR</div>
+            <div>
+              <div class="author-name">Sarah Rahman</div>
+              <div class="author-role">CTO, NovaTech</div>
+            </div>
+            <div class="stars">★★★★★</div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="quote-icon">"</div>
+          <p>Working with Nimratpal felt effortless. He understood our brand from day one. The e-commerce site increased our conversion rate by 40% in just two months.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar av2">MK</div>
+            <div>
+              <div class="author-name">Marcus Klein</div>
+              <div class="author-role">Founder, Luxe Co.</div>
+            </div>
+            <div class="stars">★★★★★</div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="quote-icon">"</div>
+          <p>The mobile app Nimrat built is used by over 10,000 users. Smooth, beautiful, and bug-free. His attention to performance is remarkable for someone so young.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar av3">JP</div>
+            <div>
+              <div class="author-name">Jenna Park</div>
+              <div class="author-role">Product Lead, Bloom</div>
+            </div>
+            <div class="stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact-wrapper">
+        <div class="contact-left reveal">
+          <div class="section-label">Contact</div>
+          <h2 class="section-title">Let's Build Something <em>Great</em></h2>
+          <p class="contact-text">Whether you have a project in mind, want to collaborate, or just want to say hello — my inbox is always open.</p>
+          <div class="contact-links">
+
+  <a href="mailto:the.nimrat.co@gmail.com" class="contact-link">
+    📧 the.nimrat.co@gmail.com
+  </a>
+
+  <a href="https://www.linkedin.com/in/nimratpal-singh-b8526135b" target="_blank" class="contact-link">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+      <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+      <rect x="2" y="9" width="4" height="12"/>
+      <circle cx="4" cy="4" r="2"/>
+    </svg>
+    linkedin.com/in/nimratpal-singh
+  </a>
+
+  <a href="https://github.com/nimratpalsingh" target="_blank" class="contact-link">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+      <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+    </svg>
+    github.com/nimratpalsingh
+  </a>
+  <a href="https://wa.me/917626941693" target="_blank" class="contact-link">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+  </svg>
+  wa.me/917626941639
+</a>
+
+</div>
+        </div>
+        <div class="contact-right reveal">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="john@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" placeholder="Project Inquiry" />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary full-width">
+              <span class="btn-text">Send Message</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+          </form>
+          <div class="form-success" id="formSuccess">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <p>Message sent! I'll get back to you shortly.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">AM</div>
+        <p class="footer-copy">© 2026 Nimratpal Singh. Designed & Built with ♥</p>
+        <div class="footer-socials">
+
+  <a href="https://github.com/nimratpalsingh" target="_blank" aria-label="GitHub">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+      <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+    </svg>
+  </a>
+
+  <a href="https://www.linkedin.com/in/nimratpal-singh-b8526135b" target="_blank" aria-label="LinkedIn">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+      <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+      <rect x="2" y="9" width="4" height="12"/>
+      <circle cx="4" cy="4" r="2"/>
+    </svg>
+  </a>
+
+  <a href="https://twitter.com/YOUR_TWITTER_HANDLE" target="_blank" aria-label="Twitter">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+      <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+    </svg>
+  </a>
+
+</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
